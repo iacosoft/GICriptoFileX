@@ -4,7 +4,7 @@ encryption software
 GICriptoFileX 1.0 (c)2025 Giovanni Iacobelli  >>> FREEWARE <<<
 
 E-Mail: info@iacosoft.com
-Architecture: Linux 64 bit, MS Dos 32 bit, Windows 32-64 bit, Amiga m68k, Aros i386 
+Architecture: Linux 64 bit, MS Dos 32 bit, Windows 32-64 bit, Amiga m68k, Aros i386 (ABv0)
 
 
 https://www.iacosoft.com/
